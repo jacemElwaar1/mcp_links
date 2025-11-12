@@ -7,13 +7,15 @@ Use it as a CLI _or_ as a library inside your projects—the same discovery, gra
 ### Installation
 
 ```bash
-pip install mcp-links            # core CLI
-pip install "mcp-links[viz]"     # +pyvis for HTML export
-
-# From a cloned repo
+# Clone the repo
+git clone https://github.com/jacemElwaar1/mcp_links.git
+cd mcp_links
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt  # installs the same deps declared in pyproject
+
+# (Optional) install editable with CLI entry point + HTML extras
+pip install -e ".[viz]"
 ```
 
 ### Usage
