@@ -1,0 +1,23 @@
+[project]
+name = "mcp-links"
+version = "0.1.0"
+description = "Graph visualizer for MCP topologies and runs"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "pydantic>=2",
+  "networkx>=3",
+  "typer>=0.12",
+  "rich>=13",
+]
+
+[project.optional-dependencies]
+viz = ["pyvis>=0.3.2"]
+dot = ["graphviz>=0.20.3"]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+mcp-links = "mcp_links.cli:app"
+
+[tool.setuptools]
+packages = ["mcp_links"]

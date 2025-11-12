@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../mcp"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "mcp_links "
+	}
+}
